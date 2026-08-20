@@ -1,5 +1,7 @@
 # 投哪些岗位、别投哪些
 
+具体单位名单见 [soe-list.md](soe-list.md)。这里只保留投递策略。
+
 ## 搜索关键词（直接复制）
 
 - OpenHarmony 南向 / 鸿蒙南向 / HDF

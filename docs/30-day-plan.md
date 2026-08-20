@@ -6,7 +6,7 @@
 
 - 填完 [project-inventory.md](project-inventory.md) 的 3 个模块
 - 简历压到一页：3 条结果句 + 技术栈 + 工具
-- 按 [target-jobs.md](target-jobs.md) 列出 20 家对口单位（含官网和招聘软件）
+- 按 [soe-list.md](soe-list.md) 列出第一批 10 家（大连中车 + 辽宁运营商 + 一汽启明），再扩到 20 家
 - 停止海投互联网后端
 
 ## 第 2 周：补会露怯的基础
