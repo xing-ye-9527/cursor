@@ -6,7 +6,7 @@
 
 - 填完 [project-inventory.md](project-inventory.md) 的 3 个模块
 - 简历压到一页：3 条结果句 + 技术栈 + 工具
-- 按 [soe-list.md](soe-list.md) 列出第一批 10 家（大连中车 + 辽宁运营商 + 一汽启明），再扩到 20 家
+- 按 [north-no-outsourcing.md](north-no-outsourcing.md) 列出第一批 10 家（中车所/电牵/七六〇、新松、一汽研发院、海信、浪潮、麒麟/曙光/小米）
 - 停止海投互联网后端
 
 ## 第 2 周：补会露怯的基础
